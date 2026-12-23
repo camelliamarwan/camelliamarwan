@@ -4,14 +4,23 @@ I build web and mobile applications with React, React Native, JavaScript, and Ty
 
 I'm looking for a junior software engineering role where I can build user-facing features and work on the APIs and data behind them.
 
-## HireReadyAI · ITI team project
+## HireReadyAI · ITI graduation project
 
-[HireReadyAI](https://github.com/AquariumFish2/HireReadyAI) helps recruiters publish jobs and applicants find and apply for them. I worked on both sides of that process.
+Our team built a recruiting platform where employers publish jobs and applicants track their applications. I led the team for two of our four development weeks, coordinated tasks, reviewed teammates’ work, and led the final presentation.
 
-- **For recruiters**, I built an [AI job description generator](https://github.com/camelliamarwan/HireReadyAI/commit/35538c0ca225707787a24a239f533a0fe24b501b) with form validation and a Supabase Edge Function that checks the structure of the model's response.
-- **For applicants**, I worked on [job search and filters](https://github.com/camelliamarwan/HireReadyAI/commit/d44c031aac3db33c833a6722d43df627d0f58ffa) and [Google sign-in](https://github.com/camelliamarwan/HireReadyAI/commit/fb2b8eb134210937a263ec7cfa994154981f9579). On mobile, I built the screens for browsing jobs, viewing details, and applying.
+[Try the web app](https://hirereadyai-rho.vercel.app/) · [Watch the mobile demo](https://drive.google.com/file/d/14msHB_YxMBp31quthBjt0X8cALYEuCyG/view?usp=sharing) · [Team repository](https://github.com/AquariumFish2/HireReadyAI)
 
-[My web commits](https://github.com/camelliamarwan/HireReadyAI/commits?author=camelliamarwan)
+### Web · React and Supabase
+
+- I built an [AI job description generator](https://github.com/camelliamarwan/HireReadyAI/commit/35538c0ca225707787a24a239f533a0fe24b501b) with form validation and a Supabase Edge Function that checks the structure of the model’s response.
+- I implemented [job search and filters](https://github.com/camelliamarwan/HireReadyAI/commit/d44c031aac3db33c833a6722d43df627d0f58ffa), job details, and the application flow. I also integrated [Google sign-in](https://github.com/camelliamarwan/HireReadyAI/commit/fb2b8eb134210937a263ec7cfa994154981f9579) and built charts to help applicants track their progress.
+
+### Mobile · React Native and Expo
+
+- I built the [job application flow](https://github.com/camelliamarwan/HireReadyAI_mobile/commit/5e54a6e6c7411e6363baa3a0b54a1569a527ed6a), from browsing openings and viewing job details to answering screening questions and submitting applications.
+- I built applicant onboarding and profile screens, added Google sign-up, and fixed localization issues. I also fixed file uploads and updated job cards to show when an applicant had already applied.
+
+[My web commits](https://github.com/camelliamarwan/HireReadyAI/commits?author=camelliamarwan) · [My mobile commits](https://github.com/camelliamarwan/HireReadyAI_mobile/commits?author=camelliamarwan)
 
 ## Selected projects
 
