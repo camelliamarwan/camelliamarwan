@@ -6,7 +6,7 @@ I'm looking for a junior software engineering role where I can build user-facing
 
 ## HireReadyAI · ITI graduation project
 
-Our team built a recruiting platform where employers publish jobs and applicants track their applications. I led the team for th entire four development weeks, coordinated tasks, reviewed teammates’ work, and led the final presentation.
+Our team built a recruiting platform where employers publish jobs and applicants track their applications. I led the team throughout the four-week development period, coordinated tasks and delivered the final presentation.
 
 [Try the web app](https://hirereadyai-rho.vercel.app/) · [Watch the mobile demo](https://drive.google.com/file/d/14msHB_YxMBp31quthBjt0X8cALYEuCyG/view?usp=sharing) · [Team repository](https://github.com/AquariumFish2/HireReadyAI)
 
